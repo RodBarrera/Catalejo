@@ -20,14 +20,14 @@ explícitamente autorizado para probar escáneres de puertos.
 Descubrimiento de servicios, identificación de versiones, correlación de CVEs
 reales (incluso recientes) y clasificación del riesgo, en tiempo real:
 
-![Vista terminal: escaneo y resumen ejecutivo](docs/scan-scanme.png)
+![Vista terminal: escaneo y resumen ejecutivo](docs/reporte-scanme.png)
 
 ### Reporte PDF
 
 A partir del mismo escaneo, Catalejo genera un informe ejecutivo en PDF con el
 inventario de puertos, el resumen de riesgo y los hallazgos priorizados:
 
-![Reporte ejecutivo en PDF](docs/reporte-scanme.png)
+![Reporte ejecutivo en PDF](docs/scan-scanme.png)
 
 ### Reporte HTML
 
@@ -48,7 +48,7 @@ pentest real:
   escrito.
 - Acota el tamaño de los rangos para evitar barridos masivos accidentales.
 
-Úsala únicamente en laboratorios propios, máquinas de práctica (p. ej. tu propia
+Recuerda: Úsala únicamente en laboratorios propios, máquinas de práctica (p. ej. tu propia
 VM) o entornos donde tengas permiso explícito.
 
 ## Instalación
