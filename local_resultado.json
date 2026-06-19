@@ -1,0 +1,41 @@
+{
+  "target": "127.0.0.1",
+  "findings": [
+    {
+      "service": {
+        "host": "127.0.0.1",
+        "port": 8000,
+        "name": "http",
+        "product": null,
+        "version": null,
+        "banner": "HTTP/1.0 200 OK\r\nServer: SimpleHTTP/0.6 Python/3.13.12\r\nDate: Fri, 19 Jun 2026 17:05:29 GMT\r\nContent-type: text/html; charset=utf-8\r\nContent-Length: 397"
+      },
+      "cves": []
+    },
+    {
+      "service": {
+        "host": "127.0.0.1",
+        "port": 8080,
+        "name": "http-proxy",
+        "product": "Apache httpd",
+        "version": "2.4.49",
+        "banner": "HTTP/1.1 200 OK\r\nDate: Fri, 19 Jun 2026 17:05:29 GMT\r\nServer: Apache/2.4.49 (Unix)\r\nLast-Modified: Mon, 11 Jun 2007 18:53:14 GMT\r\nETag: \"2d-432a5e4a73a80\"\r\nAccept-Ranges: bytes\r\nContent-Length: 45\r\nConnection: close\r\nContent-Type: text/html"
+      },
+      "cves": []
+    }
+  ],
+  "open_ports": [
+    {
+      "host": "127.0.0.1",
+      "port": 8000,
+      "banner": "HTTP/1.0 200 OK\r\nServer: SimpleHTTP/0.6 Python/3.13.12\r\nDate: Fri, 19 Jun 2026 17:05:29 GMT\r\nContent-type: text/html; charset=utf-8\r\nContent-Length: 397"
+    },
+    {
+      "host": "127.0.0.1",
+      "port": 8080,
+      "banner": "HTTP/1.1 200 OK\r\nDate: Fri, 19 Jun 2026 17:05:29 GMT\r\nServer: Apache/2.4.49 (Unix)\r\nLast-Modified: Mon, 11 Jun 2007 18:53:14 GMT\r\nETag: \"2d-432a5e4a73a80\"\r\nAccept-Ranges: bytes\r\nContent-Length: 45\r\nConnection: close\r\nContent-Type: text/html"
+    }
+  ],
+  "started_at": "2026-06-19 17:05:27Z",
+  "finished_at": "2026-06-19 17:05:30Z"
+}

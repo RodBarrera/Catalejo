@@ -1,0 +1,107 @@
+{
+  "target": "scanme.nmap.org",
+  "findings": [
+    {
+      "service": {
+        "host": "45.33.32.156",
+        "port": 22,
+        "name": "ssh",
+        "product": "OpenSSH",
+        "version": "6.6",
+        "banner": "SSH-2.0-OpenSSH_6.6.1p1 Ubuntu-2ubuntu2.13"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2014-2653",
+          "description": "The verify_host_key function in sshconnect.c in the client in OpenSSH 6.6 and earlier allows remote servers to trigger the skipping of SSHFP DNS RR checking by presenting an unacceptable HostCertificate.",
+          "cvss_score": 6.5,
+          "cvss_severity": "MEDIUM",
+          "criticidad": "Media",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2014-2653"
+        },
+        {
+          "cve_id": "CVE-2014-2532",
+          "description": "sshd in OpenSSH before 6.6 does not properly support wildcards on AcceptEnv lines in sshd_config, which allows remote attackers to bypass intended environment restrictions by using a substring located before a wildcard character.",
+          "cvss_score": 4.2,
+          "cvss_severity": "MEDIUM",
+          "criticidad": "Media",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2014-2532"
+        }
+      ]
+    },
+    {
+      "service": {
+        "host": "45.33.32.156",
+        "port": 80,
+        "name": "http",
+        "product": "Apache httpd",
+        "version": "2.4.7",
+        "banner": "HTTP/1.1 200 OK\r\nDate: Fri, 19 Jun 2026 23:10:20 GMT\r\nServer: Apache/2.4.7 (Ubuntu)\r\nAccept-Ranges: bytes\r\nVary: Accept-Encoding\r\nConnection: close\r\nContent-Type: text/html"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2021-44224",
+          "description": "A crafted URI sent to httpd configured as a forward proxy (ProxyRequests on) can cause a crash (NULL pointer dereference) or, for configurations mixing forward and reverse proxy declarations, can allow for requests to be directed to a declared Unix Domain Socket endpoint (Server Side Request Forgery). This issue affects Apache HTTP Server 2.4.7 up to 2.4.51 (included).",
+          "cvss_score": 8.2,
+          "cvss_severity": "HIGH",
+          "criticidad": "Alta",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-44224"
+        },
+        {
+          "cve_id": "CVE-2025-66200",
+          "description": "mod_userdir+suexec bypass via AllowOverride FileInfo vulnerability in Apache HTTP Server. Users with access to use the RequestHeader directive in htaccess can cause some CGI scripts to run under an unexpected userid.\n\nThis issue affects Apache HTTP Server: from 2.4.7 through 2.4.65.\n\nUsers are recommended to upgrade to version 2.4.66, which fixes the issue.",
+          "cvss_score": 5.4,
+          "cvss_severity": "MEDIUM",
+          "criticidad": "Media",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-66200"
+        }
+      ]
+    },
+    {
+      "service": {
+        "host": "45.33.32.156",
+        "port": 9929,
+        "name": "tcp/9929",
+        "product": null,
+        "version": null,
+        "banner": "\u0001\u0001\u0000\u0018\u001bNUj5Y\u0000\u0000\u0000\u0000^kE𑧲@:\fA\u0012\u0003zf̿ӳt\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 \u0015VcAwtreħ:*&)C"
+      },
+      "cves": []
+    },
+    {
+      "service": {
+        "host": "45.33.32.156",
+        "port": 31337,
+        "name": "tcp/31337",
+        "product": null,
+        "version": null,
+        "banner": ""
+      },
+      "cves": []
+    }
+  ],
+  "open_ports": [
+    {
+      "host": "45.33.32.156",
+      "port": 22,
+      "banner": "SSH-2.0-OpenSSH_6.6.1p1 Ubuntu-2ubuntu2.13"
+    },
+    {
+      "host": "45.33.32.156",
+      "port": 80,
+      "banner": "HTTP/1.1 200 OK\r\nDate: Fri, 19 Jun 2026 23:10:20 GMT\r\nServer: Apache/2.4.7 (Ubuntu)\r\nAccept-Ranges: bytes\r\nVary: Accept-Encoding\r\nConnection: close\r\nContent-Type: text/html"
+    },
+    {
+      "host": "45.33.32.156",
+      "port": 9929,
+      "banner": "\u0001\u0001\u0000\u0018\u001bNUj5Y\u0000\u0000\u0000\u0000^kE𑧲@:\fA\u0012\u0003zf̿ӳt\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 \u0015VcAwtreħ:*&)C"
+    },
+    {
+      "host": "45.33.32.156",
+      "port": 31337,
+      "banner": ""
+    }
+  ],
+  "started_at": "2026-06-19 23:10:16Z",
+  "finished_at": "2026-06-19 23:11:26Z"
+}

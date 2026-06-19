@@ -1,0 +1,8 @@
+# Catalejo no requiere dependencias de runtime para escanear y reportar en HTML:
+# usa solo la librería estándar (socket, urllib, concurrent.futures, argparse).
+
+# Opcional — solo si quieres generar el reporte ejecutivo en PDF:
+fpdf2>=2.7
+
+# Solo para desarrollo y tests:
+pytest>=8.0

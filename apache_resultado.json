@@ -1,0 +1,57 @@
+{
+  "target": "200.27.116.180",
+  "findings": [
+    {
+      "service": {
+        "host": "200.27.116.180",
+        "port": 80,
+        "name": "http",
+        "product": "nginx",
+        "version": "1.18.0",
+        "banner": "HTTP/1.1 301 Moved Permanently\r\nServer: nginx/1.18.0\r\nDate: Fri, 19 Jun 2026 18:04:47 GMT\r\nContent-Type: text/html\r\nContent-Length: 169\r\nConnection: close\r\nLocation: https://backend.synergiabio.com/"
+      },
+      "cves": []
+    },
+    {
+      "service": {
+        "host": "200.27.116.180",
+        "port": 3000,
+        "name": "tcp/3000",
+        "product": null,
+        "version": null,
+        "banner": "HTTP/1.0 403 Forbidden\r\nContent-Type: text/html; charset=UTF-8\r\nContent-Length: 5365"
+      },
+      "cves": []
+    },
+    {
+      "service": {
+        "host": "200.27.116.180",
+        "port": 8000,
+        "name": "http",
+        "product": "nginx",
+        "version": "1.18.0",
+        "banner": "HTTP/1.1 302 Moved Temporarily\r\nServer: nginx/1.18.0\r\nDate: Fri, 19 Jun 2026 18:04:47 GMT\r\nContent-Type: text/html\r\nContent-Length: 145\r\nConnection: close\r\nLocation: https://cbtech.mta.cl:3000/"
+      },
+      "cves": []
+    }
+  ],
+  "open_ports": [
+    {
+      "host": "200.27.116.180",
+      "port": 80,
+      "banner": "HTTP/1.1 301 Moved Permanently\r\nServer: nginx/1.18.0\r\nDate: Fri, 19 Jun 2026 18:04:47 GMT\r\nContent-Type: text/html\r\nContent-Length: 169\r\nConnection: close\r\nLocation: https://backend.synergiabio.com/"
+    },
+    {
+      "host": "200.27.116.180",
+      "port": 3000,
+      "banner": "HTTP/1.0 403 Forbidden\r\nContent-Type: text/html; charset=UTF-8\r\nContent-Length: 5365"
+    },
+    {
+      "host": "200.27.116.180",
+      "port": 8000,
+      "banner": "HTTP/1.1 302 Moved Temporarily\r\nServer: nginx/1.18.0\r\nDate: Fri, 19 Jun 2026 18:04:47 GMT\r\nContent-Type: text/html\r\nContent-Length: 145\r\nConnection: close\r\nLocation: https://cbtech.mta.cl:3000/"
+    }
+  ],
+  "started_at": "2026-06-19 18:04:45Z",
+  "finished_at": "2026-06-19 18:06:22Z"
+}

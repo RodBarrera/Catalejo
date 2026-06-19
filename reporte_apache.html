@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Reporte ejecutivo — Catalejo</title>
+<style>
+  :root { --tx:#1a1a18; --mut:#5f5e5a; --bd:#e2e0d8; --bg:#faf9f5; }
+  * { box-sizing:border-box; }
+  body { font-family:-apple-system,Segoe UI,Roboto,sans-serif; color:var(--tx);
+         background:var(--bg); margin:0; padding:40px; line-height:1.55; }
+  .wrap { max-width:900px; margin:0 auto; background:#fff; border:1px solid var(--bd);
+          border-radius:12px; padding:40px; }
+  h1 { font-size:24px; margin:0 0 4px; }
+  .sub { color:var(--mut); font-size:14px; margin-bottom:24px; }
+  .meta { display:flex; flex-wrap:wrap; gap:24px; font-size:14px; color:var(--mut);
+          border-top:1px solid var(--bd); border-bottom:1px solid var(--bd);
+          padding:14px 0; margin-bottom:24px; }
+  .meta b { color:var(--tx); font-weight:600; }
+  h2 { font-size:18px; margin:28px 0 12px; }
+  .badges { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:8px; }
+  .badge { color:#fff; padding:6px 12px; border-radius:6px; font-size:13px; font-weight:600; }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th { text-align:left; background:#f1efe8; padding:10px; border-bottom:2px solid var(--bd); }
+  td { padding:12px 10px; border-bottom:1px solid var(--bd); vertical-align:top; }
+  ul.cves { list-style:none; margin:0; padding:0; }
+  ul.cves li { margin-bottom:10px; }
+  .pill { color:#fff; padding:2px 8px; border-radius:10px; font-size:11px; font-weight:600; }
+  .desc { color:var(--mut); font-size:12px; margin-top:3px; }
+  .accion { font-size:13px; }
+  .ok { color:#0f6e56; font-weight:500; }
+  a { color:#185FA5; }
+  footer { margin-top:28px; padding-top:14px; border-top:1px solid var(--bd);
+           color:var(--mut); font-size:12px; }
+</style></head>
+<body><div class="wrap">
+  <h1>Reporte ejecutivo de evaluación</h1>
+  <div class="sub">Generado por Catalejo · 2026-06-19 22:23 UTC</div>
+
+  <div class="meta">
+    <span>Objetivo: <b>200.27.116.180</b></span>
+    <span>Inicio: <b>2026-06-19 18:04:45Z</b></span>
+    <span>Fin: <b>2026-06-19 18:06:22Z</b></span>
+    <span>Puertos abiertos: <b>3</b></span>
+    <span>CVEs encontrados: <b>0</b></span>
+  </div>
+
+  <h2>Resumen de riesgo</h2>
+  <div class="badges"><span class="badge" style="background:#5F5E5A">Sin CVEs</span></div>
+
+  <h2>Puertos y servicios detectados</h2>
+  <table><thead><tr><th>Activo</th><th>Servicio</th><th>Producto</th><th>Versión</th></tr></thead><tbody><tr><td><strong>200.27.116.180:80</strong></td><td>http</td><td>nginx</td><td>1.18.0</td></tr><tr><td><strong>200.27.116.180:3000</strong></td><td>tcp/3000</td><td>—</td><td>—</td></tr><tr><td><strong>200.27.116.180:8000</strong></td><td>http</td><td>nginx</td><td>1.18.0</td></tr></tbody></table>
+
+  <h2>Hallazgos priorizados</h2>
+  <p class="ok">No se correlacionaron CVEs para los servicios identificados.</p>
+
+  <footer>
+    Documento confidencial. Evaluación realizada sobre objetivo autorizado.
+    Las CVEs y puntajes CVSS provienen del National Vulnerability Database (NVD/NIST).
+  </footer>
+</div></body></html>
